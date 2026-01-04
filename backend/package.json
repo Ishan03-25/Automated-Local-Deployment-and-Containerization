@@ -1,0 +1,31 @@
+{
+  "name": "autonomix-backend",
+  "version": "1.0.0",
+  "description": "Autonomix - Automated GitHub repository analysis and deployment platform",
+  "license": "ISC",
+  "author": "Ishan",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "npx tsc -b",
+    "dev": "npx tsc -b && node dist/index.js",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "simple-git": "^3.27.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.10.2",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}

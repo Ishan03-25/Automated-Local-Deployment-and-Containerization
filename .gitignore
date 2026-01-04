@@ -1,0 +1,69 @@
+### Node.js
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+### Next.js / Frontend build
+.next/
+out/
+dist/
+build/
+frontend/.next/
+frontend/out/
+
+### Backend repos (monorepo / nested folders)
+backend/repos/**/node_modules/
+backend/repos/**/.next/
+backend/repos/**/dist/
+backend/repos/**/build/
+
+### Environment
+.env
+.env.*
+
+### Logs
+logs/
+*.log
+npm-debug.log*
+
+### TypeScript
+*.tsbuildinfo
+
+### Coverage
+coverage/
+.nyc_output/
+
+### Prisma
+/prisma/dev.db
+**/prisma/dev.db
+node_modules/.prisma
+**/.prisma
+
+### Editor/IDE
+.vscode/
+.idea/
+*.sublime-workspace
+.history/
+
+### OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Caches & temp
+.cache/
+.turbo/
+.parcel-cache/
+tmp/
+*.tgz
+
+### Docker (local overrides)
+docker-compose.override.yml
+
+### Misc
+*.pid
+*.seed
+*.pid.lock
